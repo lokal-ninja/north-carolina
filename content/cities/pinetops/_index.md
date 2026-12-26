@@ -1,6 +1,6 @@
 ---
 title: Pinetops
 url: /pinetops/
-latitude: 35.791
-longitude: -77.638
+latitude: 35.781
+longitude: -77.604
 ---
